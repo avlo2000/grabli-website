@@ -20,11 +20,11 @@ Open `index.html` directly in a browser. For a local web-server preview, run:
 python3 -m http.server 8000
 ```
 
-Then open `http://localhost:8000`. The C2 mission video is included in `assets/`
-and plays locally, with English captions, at 2× speed (40.65 seconds). It uses
-native playback controls and loads only when played. The separate YouTube
-project demo requires internet access and may refuse embedded playback from
-local file URLs; its direct YouTube link remains available.
+Then open `http://localhost:8000`. Both demo videos are included in `assets/`
+and play locally. The C2 mission video has English captions and runs at 2× speed
+(40.65 seconds). The project demo runs at 2× speed (2 minutes 14 seconds) and has
+no audio. Both use native playback controls, load only when played and include
+download links. No internet access or JavaScript is needed for playback.
 
 ## Publish with the included script
 
@@ -38,7 +38,7 @@ python3 publish.py --repo grabli-website
 
 For a new repository, confirm the public publication when prompted. If the
 repository already exists under the authenticated account, the script updates
-`index.html`, `.nojekyll`, this README and the C2 video and poster in `assets/`.
+`index.html`, `.nojekyll`, this README and both demo videos and posters in `assets/`.
 It enables GitHub Pages from the default branch root when needed, then checks
 the deployment and reports
 `LIVE and verified` only after a successful HTTP response containing the page.
@@ -74,9 +74,9 @@ Official documentation:
 
 ## Edit
 
-All copy, styles and the small demo-loader script live in `index.html`. The logo
+All copy and styles live in `index.html`. The logo
 and module illustration are embedded as image data, so there is no build step,
-framework, package installation or font download. The C2 video and poster use
+framework, package installation or font download. Both videos and posters use
 relative paths in `assets/`, so the page works at repository subpaths without
 modification.
 
@@ -84,8 +84,10 @@ Search for the HTML section IDs `product`, `technology`, `validation`, `demo` an
 `contact` to find the corresponding text. The C2 player is `c2-demo-video`; its
 video is `assets/grabli-c2-demo-2x.mp4` and its preview image is
 `assets/grabli-c2-demo-poster.jpg`. The English captions are part of the video.
-The YouTube ID is `Si6ZT7ueMGU`. Its player uses youtube-nocookie.com and is not
-loaded until the visitor presses play.
+The project player is `project-demo-video`; its video is
+`assets/grabli-project-demo-2x.mp4` and its preview image is
+`assets/grabli-project-demo-poster.jpg`. The supplied project clip is included
+without re-encoding and is optimized for progressive playback.
 No analytics, signup form or site-owned cookies have been added.
 
 ## Validation performed on the supplied files
@@ -93,11 +95,10 @@ No analytics, signup form or site-owned cookies have been added.
 - Desktop, tablet and mobile layouts checked at widths 1440, 768, 390 and 320 px.
 - No horizontal overflow, broken inline images or JavaScript errors detected.
 - All in-page anchors resolve; all images have alternative text attributes.
-- No third-party network request occurs until the demo is activated or an
-  external contact link is followed.
+- No third-party network request occurs unless an external contact link is followed.
 - C2 video playback, seeking, local assets and responsive layout checked locally.
-- YouTube demo-button interaction checked with the video response mocked. Actual
-  YouTube playback and third-party contact destinations have not been tested.
+- Project demo playback, seeking and responsive layout checked locally.
+- Third-party contact destinations have not been tested.
 - Production deployment has **not** been performed in the authoring session.
 
 The project copy is based on the supplied materials; product claims and
