@@ -6,8 +6,8 @@ original GRABLI mark and sensor-module illustration.
 
 The public page includes the product overview, supported FPV platforms,
 physics-aware AI positioning, early validation, pilot testimonial, captioned C2
-mission demo, project demo, manufacturing milestones and existing WhatsApp /
-Signal contact links.
+mission demo, project demo, manufacturing milestones, partner websites and
+WhatsApp / Signal contact links.
 Financial figures, operating-band specifications, internal NDA relationships and
 individual attribution are not included. Original presentations and one-pager
 PDFs must not be uploaded alongside the website.
@@ -38,7 +38,7 @@ python3 publish.py --repo grabli-website
 
 For a new repository, confirm the public publication when prompted. If the
 repository already exists under the authenticated account, the script updates
-`index.html`, `.nojekyll`, this README and both demo videos and posters in `assets/`.
+`index.html`, `.nojekyll`, this README and the logo, videos and posters in `assets/`.
 It enables GitHub Pages from the default branch root when needed, then checks
 the deployment and reports
 `LIVE and verified` only after a successful HTTP response containing the page.
@@ -80,8 +80,13 @@ framework, package installation or font download. Both videos and posters use
 relative paths in `assets/`, so the page works at repository subpaths without
 modification.
 
-Search for the HTML section IDs `product`, `technology`, `validation`, `demo` and
-`contact` to find the corresponding text. The C2 player is `c2-demo-video`; its
+Search for the HTML section IDs `product`, `technology`, `validation`, `demo`,
+`partners` and `contact` to find the corresponding text. Partner links appear in
+both Traction and Partners. The Partners list uses the inline SVG mark from
+[Bellum Systems](https://bellum.systems/) and the header logo from
+[DOD Solution](https://dodsolution.com/) in `assets/dod-solution-logo.png`.
+
+The C2 player is `c2-demo-video`; its
 video is `assets/grabli-c2-demo-2x.mp4` and its preview image is
 `assets/grabli-c2-demo-poster.jpg`. The English captions are part of the video.
 The project player is `project-demo-video`; its video is
@@ -95,7 +100,7 @@ No analytics, signup form or site-owned cookies have been added.
 - Desktop, tablet and mobile layouts checked at widths 1440, 768, 390 and 320 px.
 - No horizontal overflow, broken inline images or JavaScript errors detected.
 - All in-page anchors resolve; all images have alternative text attributes.
-- No third-party network request occurs unless an external contact link is followed.
+- No third-party network request occurs unless an external link is followed.
 - C2 video playback, seeking, local assets and responsive layout checked locally.
 - Project demo playback, seeking and responsive layout checked locally.
 - Third-party contact destinations have not been tested.
